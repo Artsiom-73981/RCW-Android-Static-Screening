@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Contents of This Reproducibility Package
+## 1. Contents of This Repository
 
 - `download_pilot.py` — Reproducible downloader that queries the public F-Droid repository API (`https://f-droid.org/api/v1/packages/<package_id>`) and downloads the 20 open-source Android APKs (`<= 55 MB`) into `apks_pilot/`.
 - `extract_features.py` — Static bytecode and archive analyser built on `androguard` (v4.1.4). Parses each APK without execution, extracts the seven binary indicators (`f1`–`f7`), computes the additive score (`0`–`7`) and boolean `rcw_candidate` flag, and inspects every DEX class that invokes `WebView.loadUrl`, `loadDataWithBaseURL`, or `loadData`.
@@ -21,28 +21,28 @@
 ### Step 1: Create a Python Virtual Environment and Install Dependencies
 
 ```powershell
-py -m venv analysis\venv
-.\analysis\venv\Scripts\python.exe -m pip install --upgrade pip
-.\analysis\venv\Scripts\python.exe -m pip install -r analysis\requirements.txt
+py -m venv venv
+.\venv\Scripts\python.exe -m pip install --upgrade pip
+.\venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
 ### Step 2: Download the 20 F-Droid APKs
 
 ```powershell
-.\analysis\venv\Scripts\python.exe analysis\download_pilot.py
+.\venv\Scripts\python.exe download_pilot.py
 ```
 
-This downloads the 20 APK binaries into `analysis/apks_pilot/`.
+This downloads the 20 APK binaries into `apks_pilot/`.
 
 ### Step 3: Run the Static Feature Extractor and Bytecode Inspector
 
 ```powershell
-.\analysis\venv\Scripts\python.exe analysis\extract_features.py
+.\venv\Scripts\python.exe extract_features.py
 ```
 
 This writes:
-- `analysis/out/pilot_features.csv`
-- `analysis/out/inspection_details.json`
+- `out/pilot_features.csv`
+- `out/inspection_details.json`
 
 ---
 
