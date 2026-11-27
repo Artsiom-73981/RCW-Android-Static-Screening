@@ -1,0 +1,484 @@
+{
+  "com.artifex.mupdf.viewer.app_270.apk": {
+    "load_url_classes": [],
+    "js_enabled_classes": [],
+    "bridge_classes": [],
+    "http_client_classes_count": 0,
+    "cooccur_classes": [],
+    "native_so_samples": [
+      "lib/arm64-v8a/libmupdf_java.so",
+      "lib/armeabi-v7a/libmupdf_java.so",
+      "lib/x86/libmupdf_java.so"
+    ],
+    "caller_url_strings": {}
+  },
+  "acr.browser.lightning_101.apk": {
+    "load_url_classes": [
+      "Lacr/browser/lightning/view/c0;",
+      "Lacr/browser/lightning/view/o0;",
+      "Lacr/browser/lightning/view/o;",
+      "Lacr/browser/lightning/view/z0;"
+    ],
+    "js_enabled_classes": [
+      "Lacr/browser/lightning/view/c0;"
+    ],
+    "bridge_classes": [],
+    "http_client_classes_count": 3,
+    "cooccur_classes": [],
+    "native_so_samples": [
+      "lib/arm64-v8a/libjbigi.so",
+      "lib/armeabi-v7a/libjbigi.so",
+      "lib/armeabi/libjbigi.so",
+      "lib/mips/libjbigi.so"
+    ],
+    "caller_url_strings": {
+      "Lacr/browser/lightning/view/c0;": [],
+      "Lacr/browser/lightning/view/o0;": [
+        "file://"
+      ],
+      "Lacr/browser/lightning/view/o;": [],
+      "Lacr/browser/lightning/view/z0;": []
+    }
+  },
+  "com.amaze.filemanager_126.apk": {
+    "load_url_classes": [
+      "Lcom/amaze/filemanager/asynchronous/asynctasks/DbViewerTask;"
+    ],
+    "js_enabled_classes": [],
+    "bridge_classes": [],
+    "http_client_classes_count": 5,
+    "cooccur_classes": [],
+    "native_so_samples": [
+      "lib/arm64-v8a/librootoperations.so",
+      "lib/armeabi-v7a/librootoperations.so",
+      "lib/x86/librootoperations.so",
+      "lib/x86_64/librootoperations.so"
+    ],
+    "caller_url_strings": {
+      "Lcom/amaze/filemanager/asynchronous/asynctasks/DbViewerTask;": [
+        "text/html;charset=utf-8"
+      ]
+    }
+  },
+  "com.fsck.k9_39046.apk": {
+    "load_url_classes": [
+      "Lcom/fsck/k9/view/MessageWebView;"
+    ],
+    "js_enabled_classes": [
+      "Lcom/fsck/k9/view/MessageWebView;"
+    ],
+    "bridge_classes": [],
+    "http_client_classes_count": 9,
+    "cooccur_classes": [],
+    "native_so_samples": [
+      "lib/arm64-v8a/libandroidx.graphics.path.so",
+      "lib/arm64-v8a/libdatastore_shared_counter.so",
+      "lib/arm64-v8a/libimage_processing_util_jni.so",
+      "lib/arm64-v8a/libsurface_util_jni.so",
+      "lib/armeabi-v7a/libandroidx.graphics.path.so"
+    ],
+    "caller_url_strings": {
+      "Lcom/fsck/k9/view/MessageWebView;": [
+        "about:blank",
+        "text/html"
+      ]
+    }
+  },
+  "com.keylesspalace.tusky_145.apk": {
+    "load_url_classes": [
+      "Lcom/keylesspalace/tusky/components/login/LoginWebViewActivity;"
+    ],
+    "js_enabled_classes": [
+      "Lcom/keylesspalace/tusky/components/login/LoginWebViewActivity;"
+    ],
+    "bridge_classes": [],
+    "http_client_classes_count": 2,
+    "cooccur_classes": [],
+    "native_so_samples": [
+      "lib/arm64-v8a/libandroidx.graphics.path.so",
+      "lib/arm64-v8a/libanimation-decoder-gif.so",
+      "lib/arm64-v8a/libavif_android.so",
+      "lib/arm64-v8a/libconscrypt_jni.so",
+      "lib/armeabi-v7a/libandroidx.graphics.path.so"
+    ],
+    "caller_url_strings": {
+      "Lcom/keylesspalace/tusky/components/login/LoginWebViewActivity;": []
+    }
+  },
+  "com.ichi2.anki_225033004.apk": {
+    "load_url_classes": [
+      "Lcom/ichi2/anki/Info;",
+      "Lcom/ichi2/anki/mediacheck/MediaCheckFragment;",
+      "Lcom/ichi2/anki/shareddeck/SharedDecksActivity;",
+      "Lcom/ichi2/anki/workarounds/SafeWebViewLayout;",
+      "Llz8;",
+      "Lne7;",
+      "Lr1;",
+      "Lrp;",
+      "Lvx5;",
+      "Lx0;",
+      "Ly1;",
+      "Lzw3;"
+    ],
+    "js_enabled_classes": [
+      "Lcom/ichi2/anki/Info;",
+      "Lcom/ichi2/anki/Reviewer;",
+      "Lcom/ichi2/anki/pages/PageFragment;",
+      "Lcom/ichi2/anki/pages/RemoveAccountFragment;",
+      "Lcom/ichi2/anki/previewer/CardViewerFragment;",
+      "Lcom/ichi2/anki/shareddeck/SharedDecksActivity;"
+    ],
+    "bridge_classes": [
+      "Lcom/ichi2/anki/pages/PageFragment;",
+      "Lju1;"
+    ],
+    "http_client_classes_count": 3,
+    "cooccur_classes": [],
+    "native_so_samples": [
+      "lib/x86_64/libandroidx.graphics.path.so",
+      "lib/x86_64/librsdroid.so"
+    ],
+    "caller_url_strings": {
+      "Lcom/ichi2/anki/Info;": [],
+      "Lcom/ichi2/anki/mediacheck/MediaCheckFragment;": [
+        "text/html"
+      ],
+      "Lcom/ichi2/anki/shareddeck/SharedDecksActivity;": [],
+      "Lcom/ichi2/anki/workarounds/SafeWebViewLayout;": [],
+      "Llz8;": [
+        "text/html"
+      ],
+      "Lne7;": [
+        "https://ankiweb.net"
+      ],
+      "Lr1;": [
+        "javascript:onPageFinished();"
+      ],
+      "Lrp;": [
+        "about:blank"
+      ],
+      "Lvx5;": [],
+      "Lx0;": [
+        "text/html"
+      ]
+    }
+  },
+  "de.markusfisch.android.binaryeye_184.apk": {
+    "load_url_classes": [],
+    "js_enabled_classes": [],
+    "bridge_classes": [],
+    "http_client_classes_count": 3,
+    "cooccur_classes": [],
+    "native_so_samples": [
+      "lib/arm64-v8a/libimage_processing_util_jni.so",
+      "lib/arm64-v8a/libsurface_util_jni.so",
+      "lib/arm64-v8a/libzxingcpp_android.so",
+      "lib/armeabi-v7a/libimage_processing_util_jni.so",
+      "lib/armeabi-v7a/libsurface_util_jni.so"
+    ],
+    "caller_url_strings": {}
+  },
+  "de.baumann.browser_159.apk": {
+    "load_url_classes": [
+      "Lde/baumann/browser/activity/BrowserActivity;",
+      "Lde/baumann/browser/browser/NinjaWebViewClient;",
+      "Lde/baumann/browser/view/NinjaWebView;"
+    ],
+    "js_enabled_classes": [
+      "Lde/baumann/browser/view/NinjaWebView;"
+    ],
+    "bridge_classes": [
+      "Lde/baumann/browser/view/NinjaWebView;"
+    ],
+    "http_client_classes_count": 2,
+    "cooccur_classes": [],
+    "native_so_samples": [],
+    "caller_url_strings": {
+      "Lde/baumann/browser/activity/BrowserActivity;": [
+        "about:blank",
+        "file://",
+        "https://codeberg.org/Gaukler_Faun/FOSS_Browser/wiki",
+        "https://codeberg.org/Gaukler_Faun/FOSS_Browser/wiki/Home",
+        "https://codeberg.org/Gaukler_Faun/FOSS_Browser/wiki/Overview",
+        "https://codeberg.org/Gaukler_Faun/FOSS_Browser/wiki/Settings-Dialog.-",
+        "javascript:(function() {var allImgs = document.getElementsByTagName('img');var targetImg = null;var searchUrl = '",
+        "text/html"
+      ],
+      "Lde/baumann/browser/browser/NinjaWebViewClient;": [
+        "file://",
+        "file:///httpservice/"
+      ],
+      "Lde/baumann/browser/view/NinjaWebView;": [
+        "about:blank",
+        "http://",
+        "https://",
+        "https://codeberg.org/Gaukler_Faun/FOSS_Browser/wiki"
+      ]
+    }
+  },
+  "de.danoeh.antennapod_3130095.apk": {
+    "load_url_classes": [
+      "Landroidx/media3/ui/WebViewSubtitleOutput;",
+      "Lde/danoeh/antennapod/ui/screen/episode/ItemFragment;",
+      "Lde/danoeh/antennapod/ui/screen/playback/audio/ItemDescriptionFragment;"
+    ],
+    "js_enabled_classes": [],
+    "bridge_classes": [],
+    "http_client_classes_count": 9,
+    "cooccur_classes": [],
+    "native_so_samples": [
+      "lib/arm64-v8a/libconscrypt_jni.so",
+      "lib/armeabi-v7a/libconscrypt_jni.so",
+      "lib/x86/libconscrypt_jni.so",
+      "lib/x86_64/libconscrypt_jni.so"
+    ],
+    "caller_url_strings": {
+      "Landroidx/media3/ui/WebViewSubtitleOutput;": [
+        "text/html"
+      ],
+      "Lde/danoeh/antennapod/ui/screen/episode/ItemFragment;": [
+        "about:blank",
+        "https://127.0.0.1",
+        "text/html"
+      ],
+      "Lde/danoeh/antennapod/ui/screen/playback/audio/ItemDescriptionFragment;": [
+        "about:blank",
+        "https://127.0.0.1",
+        "text/html"
+      ]
+    }
+  },
+  "org.adaway_60104.apk": {
+    "load_url_classes": [],
+    "js_enabled_classes": [],
+    "bridge_classes": [],
+    "http_client_classes_count": 15,
+    "cooccur_classes": [],
+    "native_so_samples": [
+      "lib/arm64-v8a/libc++_shared.so",
+      "lib/arm64-v8a/libcrypto.so",
+      "lib/arm64-v8a/libsentry-android.so",
+      "lib/arm64-v8a/libsentry.so",
+      "lib/arm64-v8a/libssl.so"
+    ],
+    "caller_url_strings": {}
+  },
+  "com.kunzisoft.keepass.libre_45800.apk": {
+    "load_url_classes": [],
+    "js_enabled_classes": [],
+    "bridge_classes": [],
+    "http_client_classes_count": 8,
+    "cooccur_classes": [],
+    "native_so_samples": [
+      "lib/arm64-v8a/libaes.so",
+      "lib/arm64-v8a/libargon2.so",
+      "lib/armeabi-v7a/libaes.so",
+      "lib/armeabi-v7a/libargon2.so",
+      "lib/x86/libaes.so"
+    ],
+    "caller_url_strings": {}
+  },
+  "org.briarproject.briar.android_10524.apk": {
+    "load_url_classes": [],
+    "js_enabled_classes": [],
+    "bridge_classes": [],
+    "http_client_classes_count": 13,
+    "cooccur_classes": [],
+    "native_so_samples": [
+      "lib/arm64-v8a/liblyrebird.so",
+      "lib/arm64-v8a/libtor.so",
+      "lib/armeabi-v7a/liblyrebird.so",
+      "lib/armeabi-v7a/libtor.so",
+      "lib/x86/liblyrebird.so"
+    ],
+    "caller_url_strings": {}
+  },
+  "org.kde.kdeconnect_tp_13703.apk": {
+    "load_url_classes": [],
+    "js_enabled_classes": [],
+    "bridge_classes": [],
+    "http_client_classes_count": 7,
+    "cooccur_classes": [],
+    "native_so_samples": [
+      "lib/arm64-v8a/libandroidx.graphics.path.so",
+      "lib/armeabi-v7a/libandroidx.graphics.path.so",
+      "lib/x86/libandroidx.graphics.path.so",
+      "lib/x86_64/libandroidx.graphics.path.so"
+    ],
+    "caller_url_strings": {}
+  },
+  "org.fdroid.fdroid_1023052.apk": {
+    "load_url_classes": [],
+    "js_enabled_classes": [],
+    "bridge_classes": [],
+    "http_client_classes_count": 22,
+    "cooccur_classes": [],
+    "native_so_samples": [
+      "lib/arm64-v8a/libandroidx.graphics.path.so",
+      "lib/armeabi-v7a/libandroidx.graphics.path.so",
+      "lib/x86/libandroidx.graphics.path.so",
+      "lib/x86_64/libandroidx.graphics.path.so"
+    ],
+    "caller_url_strings": {}
+  },
+  "org.quantumbadger.redreader_119.apk": {
+    "load_url_classes": [
+      "Landroidx/media3/ui/WebViewSubtitleOutput;",
+      "Lorg/quantumbadger/redreader/activities/OAuthLoginActivity$$ExternalSyntheticLambda0;",
+      "Lorg/quantumbadger/redreader/views/webview/WebViewFixed;"
+    ],
+    "js_enabled_classes": [
+      "Lorg/quantumbadger/redreader/activities/OAuthLoginActivity;",
+      "Lorg/quantumbadger/redreader/fragments/WebViewFragment;",
+      "Lorg/quantumbadger/redreader/views/webview/WebViewFixed;"
+    ],
+    "bridge_classes": [
+      "Lorg/quantumbadger/redreader/views/webview/WebViewFixed;"
+    ],
+    "http_client_classes_count": 3,
+    "cooccur_classes": [],
+    "native_so_samples": [
+      "lib/arm64-v8a/libandroidx.graphics.path.so",
+      "lib/arm64-v8a/libzstd-jni-1.5.7-6.so",
+      "lib/armeabi-v7a/libandroidx.graphics.path.so",
+      "lib/armeabi-v7a/libzstd-jni-1.5.7-6.so",
+      "lib/x86/libandroidx.graphics.path.so"
+    ],
+    "caller_url_strings": {
+      "Landroidx/media3/ui/WebViewSubtitleOutput;": [
+        "text/html"
+      ],
+      "Lorg/quantumbadger/redreader/activities/OAuthLoginActivity$$ExternalSyntheticLambda0;": [],
+      "Lorg/quantumbadger/redreader/views/webview/WebViewFixed;": []
+    }
+  },
+  "eu.faircode.email_2341.apk": {
+    "load_url_classes": [
+      "Leu/faircode/email/ActivityAMP$2;",
+      "Leu/faircode/email/ActivityCode$4;",
+      "Leu/faircode/email/AdapterMessage$ViewHolder$14;",
+      "Leu/faircode/email/AdapterMessage;",
+      "Leu/faircode/email/FragmentDialogOpenFull;",
+      "Leu/faircode/email/FragmentDialogPrint$8;",
+      "Leu/faircode/email/Helper;",
+      "Leu/faircode/email/WebViewEx;"
+    ],
+    "js_enabled_classes": [
+      "Leu/faircode/email/ActivityAMP;",
+      "Leu/faircode/email/ActivityCode;",
+      "Leu/faircode/email/FragmentDialogOpenFull;",
+      "Leu/faircode/email/FragmentDialogPrint$8;",
+      "Leu/faircode/email/WebViewEx;"
+    ],
+    "bridge_classes": [],
+    "http_client_classes_count": 38,
+    "cooccur_classes": [],
+    "native_so_samples": [
+      "lib/arm64-v8a/libfairemail.so",
+      "lib/armeabi-v7a/libfairemail.so",
+      "lib/x86/libfairemail.so",
+      "lib/x86_64/libfairemail.so"
+    ],
+    "caller_url_strings": {
+      "Leu/faircode/email/ActivityAMP$2;": [
+        "javascript:",
+        "text/html"
+      ],
+      "Leu/faircode/email/ActivityCode$4;": [
+        "  <link href=\"file:///android_asset/prism-autolinker.min.css\" rel=\"stylesheet\" />",
+        "  <script src=\"file:///android_asset/prism-autolinker.min.js\"></script>",
+        "  <style>    body { margin: 0 !important; font-size: smaller !important; }    pre { margin-top: 0 !important; margin-bot",
+        "<!DOCTYPE html><html><head>  <meta charset=\"utf-8\" />  <meta name=\"viewport\" content=\"width=device-width, initial-scale=",
+        "file:///android_asset/",
+        "text/html"
+      ],
+      "Leu/faircode/email/AdapterMessage$ViewHolder$14;": [
+        "text/html"
+      ],
+      "Leu/faircode/email/AdapterMessage;": [
+        "text/html"
+      ],
+      "Leu/faircode/email/FragmentDialogOpenFull;": [
+        "text/html"
+      ],
+      "Leu/faircode/email/FragmentDialogPrint$8;": [
+        "about:blank",
+        "text/html"
+      ],
+      "Leu/faircode/email/Helper;": [
+        "https://contact.faircode.eu/?product=fairemailsupport",
+        "https://email.faircode.eu/docs/FAQ-",
+        "https://email.faircode.eu/privacy/",
+        "https://github.com/M66B/FairEmail/blob/master/FAQ.md",
+        "https://github.com/M66B/FairEmail/blob/master/FAQ.md#faq147",
+        "text/html"
+      ],
+      "Leu/faircode/email/WebViewEx;": []
+    }
+  },
+  "org.secuso.privacyfriendlytodolist_103.apk": {
+    "load_url_classes": [],
+    "js_enabled_classes": [],
+    "bridge_classes": [],
+    "http_client_classes_count": 0,
+    "cooccur_classes": [],
+    "native_so_samples": [],
+    "caller_url_strings": {}
+  },
+  "org.schabi.newpipe_1015.apk": {
+    "load_url_classes": [
+      "Lcom/google/android/exoplayer2/ui/WebViewSubtitleOutput;",
+      "Lorg/schabi/newpipe/error/ReCaptchaActivity;"
+    ],
+    "js_enabled_classes": [
+      "Lorg/schabi/newpipe/error/ReCaptchaActivity;"
+    ],
+    "bridge_classes": [],
+    "http_client_classes_count": 13,
+    "cooccur_classes": [],
+    "native_so_samples": [
+      "lib/arm64-v8a/libandroidx.graphics.path.so",
+      "lib/armeabi-v7a/libandroidx.graphics.path.so",
+      "lib/x86/libandroidx.graphics.path.so",
+      "lib/x86_64/libandroidx.graphics.path.so"
+    ],
+    "caller_url_strings": {
+      "Lcom/google/android/exoplayer2/ui/WebViewSubtitleOutput;": [
+        "text/html"
+      ],
+      "Lorg/schabi/newpipe/error/ReCaptchaActivity;": [
+        "about:blank",
+        "https://www.youtube.com"
+      ]
+    }
+  },
+  "org.tasks_151410.apk": {
+    "load_url_classes": [],
+    "js_enabled_classes": [],
+    "bridge_classes": [],
+    "http_client_classes_count": 20,
+    "cooccur_classes": [],
+    "native_so_samples": [
+      "lib/arm64-v8a/libandroidx.graphics.path.so",
+      "lib/arm64-v8a/libdatastore_shared_counter.so",
+      "lib/arm64-v8a/libetebase_jni.so",
+      "lib/arm64-v8a/libsqliteJni.so",
+      "lib/armeabi-v7a/libandroidx.graphics.path.so"
+    ],
+    "caller_url_strings": {}
+  },
+  "org.videolan.vlc_13070208.apk": {
+    "load_url_classes": [],
+    "js_enabled_classes": [],
+    "bridge_classes": [],
+    "http_client_classes_count": 32,
+    "cooccur_classes": [],
+    "native_so_samples": [
+      "lib/x86_64/libc++_shared.so",
+      "lib/x86_64/libmla.so",
+      "lib/x86_64/libvlc.so",
+      "lib/x86_64/libvlcjni.so"
+    ],
+    "caller_url_strings": {}
+  }
+}
