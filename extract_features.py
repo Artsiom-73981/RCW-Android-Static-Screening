@@ -116,11 +116,13 @@ def analyze(path):
     f4 = bool(load_url) and has_http_string
     f5_classes = load_url & http_clients
     f5 = bool(f5_classes)
+    f5_pkg = bool(load_url) and bool(http_clients)
     f6 = remote_cfg
     f7 = bool(native_so)
 
     score = sum([f1, f2, f3, f4, f5, f6, f7])
     rcw_candidate = f1 and f2 and f4 and (f5 or f6)
+    rcw_pkg_baseline = f1 and f2 and f4 and (f5_pkg or f6)
 
     # Collect bytecode inspection details for loadUrl caller classes
     caller_details = {}
@@ -152,6 +154,8 @@ def analyze(path):
         "f7_native_so": int(f7),
         "score": score,
         "rcw_candidate": int(rcw_candidate),
+        "f5_pkg_cooccur": int(f5_pkg),
+        "rcw_pkg_baseline": int(rcw_pkg_baseline),
         "status": "ok",
         "seconds": dt,
         "_details": {
@@ -199,7 +203,7 @@ def main():
 
     fields = ["apk", "size_kb", "sha256", "f1_webview", "f2_js_enabled", "f3_js_bridge", "f4_nonlocal_url",
               "f5_net_webview_cooccur", "f6_remote_config", "f7_native_so",
-              "score", "rcw_candidate", "status", "seconds"]
+              "score", "rcw_candidate", "f5_pkg_cooccur", "rcw_pkg_baseline", "status", "seconds"]
     with open(out_csv, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=fields)
         w.writeheader()
